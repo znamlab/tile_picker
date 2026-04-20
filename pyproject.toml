@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tile-selector"
+version = "0.1.0"
+description = "GUI tool for selecting tiles without tissue in epifluorescence imaging experiments"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "customtkinter>=5.2.0",
+    "Pillow>=10.0.0",
+    "tifffile>=2023.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.scripts]
+tile-selector = "tile_selector.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
